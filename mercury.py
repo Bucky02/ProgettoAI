@@ -24,7 +24,6 @@ class MercuryEnv(gym.Env):
         self.closure_step = closure_step
         self.render_mode = render_mode
         self.action_space = spaces.Discrete(len(self.ACTIONS))
-        # Position, velocity, mass, one-hot color, elapsed time, gate flag, map.
         size = 10 + np.prod(self.MAP_SHAPE) * len(self.TILES)
         self.observation_space = spaces.Box(-1, 1, shape=(int(size),), dtype=np.float32)
 

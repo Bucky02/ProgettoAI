@@ -90,7 +90,6 @@ class ColorSubgoal(gym.Wrapper):
 
         self.current_goal = None
 
-        # In assenza di un percorso valido, indica il centro della cella corrente.
         self.current_target = np.floor(env.position) + 0.5
         self.current_waypoint = self.current_target
 
@@ -161,5 +160,4 @@ class ColorSubgoal(gym.Wrapper):
                 visited.add(cell)
                 queue.append(cell)
 
-        # Se al momento non esiste un percorso, proponi la cella corrente.
         return None

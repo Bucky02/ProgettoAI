@@ -173,7 +173,6 @@ def upright(screen,x,y,tile,closed,origin,scale):
         pg.draw.lines(screen,PURPLE,True,quad(x,y,.17,4,origin,scale),max(1,round(3*scale)))
     elif tile in "bg":
         color=BLUE if tile=="b" else GREEN
-        # A gate frame with a translucent-looking closed face, all in 2D.
         a=project(x+.52,y+.12,0,origin,scale)
         b=project(x+.52,y+.88,0,origin,scale)
         at=project(x+.52,y+.12,68,origin,scale)
@@ -197,7 +196,6 @@ def blob_sprite(color, mass_quarters):
     shape=1+.055*np.cos(3*angle)+.045*np.sin(5*angle)
     r=np.sqrt(xx*xx+yy*yy)/shape
     z=np.sqrt(np.maximum(0,1-r*r))
-    # Contrasting horizontal reflections mimic a polished liquid-metal surface.
     reflection=yy+.17*np.sin(xx*3.4)
     light=.17+.42*z-.18*yy-.12*xx
     band=np.exp(-((reflection+.36)/.13)**2)*.60
@@ -217,7 +215,6 @@ def blob_sprite(color, mass_quarters):
 
 def draw_board(screen, state, position=None, origin=(392,186), scale=1):
     board=state["board"]
-    # Subtle shadows beneath the suspended tiles.
     for y,row in enumerate(board):
         for x,tile in enumerate(row):
             if tile!=" ":

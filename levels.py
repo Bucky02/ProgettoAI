@@ -1,6 +1,6 @@
 """Original layouts. Coordinates are (column, row), with origin at top left."""
-# . floor, space void, # wall, ! hazard, S spawn, E exit,
-# B/G dye station, b/g matching gate, X timed gate.
+
+
 LEVELS = {
     "navigation_train_a": ("S... ", "   . ", " !..E"),
     "navigation_train_b": ("S.   ", " ... ", "   . ", " !.E "),
