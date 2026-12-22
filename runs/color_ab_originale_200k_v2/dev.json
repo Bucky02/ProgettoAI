@@ -1,0 +1,62 @@
+{
+  "seed": 42,
+  "training_steps": 200704,
+  "progress_scale": 0.0,
+  "training_levels": [
+    "color_train_a",
+    "color_train_b"
+  ],
+  "subgoal": false,
+  "train": [
+    {
+      "level": "navigation_train_a",
+      "is_success": false,
+      "mass": 0.0,
+      "steps": 21,
+      "gate_closed": false,
+      "return": -3.21
+    },
+    {
+      "level": "navigation_train_b",
+      "is_success": false,
+      "mass": 0.0,
+      "steps": 13,
+      "gate_closed": false,
+      "return": -3.13
+    },
+    {
+      "level": "color_train_a",
+      "is_success": true,
+      "mass": 1.0,
+      "steps": 185,
+      "gate_closed": false,
+      "return": 1.1499999999999988
+    },
+    {
+      "level": "color_train_b",
+      "is_success": false,
+      "mass": 0.0,
+      "steps": 298,
+      "gate_closed": true,
+      "return": -5.979999999999981
+    }
+  ],
+  "dev": [
+    {
+      "level": "navigation_dev",
+      "is_success": false,
+      "mass": 0.0,
+      "steps": 8,
+      "gate_closed": false,
+      "return": -3.08
+    },
+    {
+      "level": "color_dev",
+      "is_success": false,
+      "mass": 0.0,
+      "steps": 270,
+      "gate_closed": false,
+      "return": -5.699999999999987
+    }
+  ]
+}

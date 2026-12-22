@@ -1,0 +1,108 @@
+{
+  "seed": 43,
+  "training_steps": 601088,
+  "progress_scale": 0.0,
+  "training_levels": [
+    "navigation_train_a",
+    "navigation_train_b",
+    "color_train_a",
+    "color_train_b",
+    "color_train_turn_n",
+    "color_train_turn_s",
+    "color_train_turn_e",
+    "color_train_turn_w"
+  ],
+  "subgoal": true,
+  "train": [
+    {
+      "level": "navigation_train_a",
+      "is_success": true,
+      "mass": 1.0,
+      "steps": 20,
+      "gate_closed": false,
+      "return": 2.8000000000000003
+    },
+    {
+      "level": "navigation_train_b",
+      "is_success": true,
+      "mass": 1.0,
+      "steps": 21,
+      "gate_closed": false,
+      "return": 2.79
+    },
+    {
+      "level": "color_train_a",
+      "is_success": true,
+      "mass": 1.0,
+      "steps": 19,
+      "gate_closed": false,
+      "return": 2.81
+    },
+    {
+      "level": "color_train_b",
+      "is_success": true,
+      "mass": 1.0,
+      "steps": 26,
+      "gate_closed": true,
+      "return": 2.74
+    },
+    {
+      "level": "color_train_turn_n",
+      "is_success": true,
+      "mass": 1.0,
+      "steps": 29,
+      "gate_closed": false,
+      "return": 2.71
+    },
+    {
+      "level": "color_train_turn_s",
+      "is_success": true,
+      "mass": 1.0,
+      "steps": 34,
+      "gate_closed": false,
+      "return": 2.66
+    },
+    {
+      "level": "color_train_turn_e",
+      "is_success": false,
+      "mass": 1.0,
+      "steps": 300,
+      "gate_closed": false,
+      "return": -3.9999999999999805
+    },
+    {
+      "level": "color_train_turn_w",
+      "is_success": false,
+      "mass": 1.0,
+      "steps": 300,
+      "gate_closed": false,
+      "return": -3.9999999999999805
+    }
+  ],
+  "dev": [
+    {
+      "level": "navigation_dev",
+      "is_success": true,
+      "mass": 0.75,
+      "steps": 28,
+      "gate_closed": false,
+      "return": 1.9700000000000002
+    },
+    {
+      "level": "color_dev",
+      "is_success": true,
+      "mass": 1.0,
+      "steps": 25,
+      "gate_closed": false,
+      "return": 2.75
+    },
+    {
+      "level": "color_dev_replan",
+      "is_success": false,
+      "mass": 1.0,
+      "steps": 300,
+      "gate_closed": true,
+      "return": -3.9999999999999805
+    }
+  ]
+}
